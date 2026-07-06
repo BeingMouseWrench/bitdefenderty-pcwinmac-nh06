@@ -1,4 +1,4 @@
-# 
+# Actualizado Bitdefender Total Security scripts para Mac OS | Gratuito Bitdefender Total Security scripts para PC Windows. Con recomendaciones de seguridad y protección de red — optimizado para el máximo rendimiento en cada plataforma.
 
 
 
